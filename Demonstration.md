@@ -7,8 +7,8 @@ Screenshot 3 : Display of the image ,which was uploaded for Vision Analysis, alo
 
 Screenshot 4 : Google App Engine Dashboard showing App Engine Summary -
 
-![https://raw.githubusercontent.com/rinypanoop/saas-exercise/master/screenshots/saas-9.png]
-(https://raw.githubusercontent.com/rinypanoop/saas-exercise/master/screenshots/saas-9.png)
+![https://raw.githubusercontent.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-9.png]
+(https://raw.githubusercontent.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-9.png)
 
 
 
