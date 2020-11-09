@@ -7,7 +7,9 @@
 
 
 * Step 2 : Activate Google Cloud Shell and run the following command to confirm your authentication -
+
            **_gcloud auth list_** // shows the active account whose credentials have been obtained.
+
            **_gcloud config list project_** // shows the Project_ID and active configuration. 
 
 
