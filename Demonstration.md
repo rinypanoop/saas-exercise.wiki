@@ -7,12 +7,11 @@ Screenshot 3 : Display of the image ,which was uploaded for Vision Analysis, alo
 
 Screenshot 4 : Google App Engine Dashboard showing App Engine Summary -
 
-![https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-8.png](https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-8.png)
-
-
-![https://raw.githubusercontent.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-9.png]
-(https://raw.githubusercontent.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-9.png)
-
+![https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-9.png]
+(https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-9.png)
 
 
 Screenshot 5 : Google App Engine Dashboard showing API Requests -
+
+![https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-8.png]
+(https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas-8.png)
