@@ -39,6 +39,7 @@ $ gcloud iam service-accounts create saas-exercise-vision
 Next, we create the private key credentials that our code will use to log in as our new service account. Create these credentials and save it as JSON file ~/key.json by using the following command:
 
 $ gcloud iam service-accounts keys create ~/key.json
+
 --iam-account saas-exercise-vision@$(PROJECT_ID).iam.gserviceaccount.com
 
 
