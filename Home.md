@@ -6,10 +6,10 @@ Exercise using Software as a Service: Google Cloud Vision API
 
 **Members in the Group:**
 
-1. Riny George
+ Riny George
 
-2. Apurva Siddappa Raj
+ Apurva Siddappa Raj
 
-3. Krishna Tank
+ Krishna Tank
 
-4. Veena Mamidi
+ Veena Mamidi
