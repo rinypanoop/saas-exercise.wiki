@@ -1,0 +1,3 @@
+
+
+We used Google Blob Storage to upload the image successfully. In order to display the uploaded image back in the browser, there were two methods - Blob Storage Serve functionality and Blob Storage provided URL-based approach. To choose the right approach, we had to spend some time and had to try both methods to understand them better. Finally we came to the conclusion that we need to include Blob Storage provided URL-based approach for our Exercise purpose.
