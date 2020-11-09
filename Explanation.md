@@ -1,4 +1,4 @@
-**Project is explained in detail : **
+**Project is explained in detail :**
 
 * Step 1 : Sign in to Google Cloud Console and create a new project. You will be provided with a unique Project_ID.
 
