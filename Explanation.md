@@ -40,7 +40,7 @@ Next, we create the private key credentials that our code will use to log in as 
 
 $ gcloud iam service-accounts keys create ~/key.json
 
---iam-account saas-exercise-vision@$(PROJECT_ID).iam.gserviceaccount.com
+--iam-account saas-exercise-vision@$(saas-exercise-1).iam.gserviceaccount.com
 
 
 ![https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas_5.png](https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas_5.png)
