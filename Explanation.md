@@ -36,12 +36,7 @@ Next, we need to create a new service account to access the Vision API by using:
 
 $ gcloud iam service-accounts create saas-exercise-vision
 
-Next, we create the private key credentials that our code will use to log in as our new service account. Create these credentials and save it as JSON file ~/key.json by using the following command:
-
-$ gcloud iam service-accounts keys create ~/key.json
-
---iam-account saas-exercise-vision@$(saas-exercise-1).iam.gserviceaccount.com
-
+Next, we create the private key credentials that our code will use to log in as our new service account. Create these credentials and save it as JSON file. To create service account, navigate to credentials -> Service Accounts -> Create Service account.
 
 ![https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas_5.png](https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas_5.png)
 
