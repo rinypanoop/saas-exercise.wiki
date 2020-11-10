@@ -56,6 +56,7 @@ Next, we create the private key credentials that our code will use to log in as 
 
 * Step 12 : Deploy the app to locally.
 
+![https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas_10.png](https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas_10.png)
 
 
 
