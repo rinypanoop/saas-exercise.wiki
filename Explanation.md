@@ -42,5 +42,20 @@ Next, we create the private key credentials that our code will use to log in as 
 
 
 
-* Step 6 : We created the project in Eclipse using Java and later included the Vision API to this
+* Step 6 : Created new project (saas-exercise)  in Eclipse using Google App Engine plugin. 
+
+* Step 7 : Included Cloud vision dependency in the project.
+
+* Step 8 : Implemented image Upload functionality using BlobStore.
+
+* Step 9: Integrated with Vision API to analyze the image, retrieve labels and display them in a HTML view.
+
+* Step 10: Configure environment variable GOOGLE_APPLICATION_CREDENTIALS with the service account credentials JSON.
+
+* Step 11: Run the application locally.
+
+* Step 12 : Deploy the app to locally.
+
+
+
 
